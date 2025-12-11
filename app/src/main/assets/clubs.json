@@ -411,7 +411,7 @@
   },
   {
     "name": "VfB Stuttgart",
-    "league": "",
+    "league": "German Bundesliga",
     "continent": "Europe",
     "country": "Germany",
     "population": 0,
@@ -421,8 +421,8 @@
   },
   {
     "name": "Fenerbahçe",
-    "league": "",
-    "continent": "Europe/Asia",
+    "league": "Turkish Super League",
+    "continent": "Europe",
     "country": "Turkey",
     "population": 0,
     "city": "Istanbul",
@@ -431,7 +431,7 @@
   },
   {
     "name": "Olympiakos",
-    "league": "",
+    "league": "Greek Super League",
     "continent": "Europe",
     "country": "Greece",
     "population": 0,
@@ -441,7 +441,7 @@
   },
   {
     "name": "Slavia Prague",
-    "league": "",
+    "league": "Czech First League",
     "continent": "Europe",
     "country": "Czech Republic",
     "population": 0,
@@ -451,7 +451,7 @@
   },
   {
     "name": "Everton FC",
-    "league": "",
+    "league": "League Rejects",
     "continent": "Europe",
     "country": "England",
     "population": 0,
@@ -461,7 +461,7 @@
   },
   {
     "name": "Lille",
-    "league": "",
+    "league": "French Ligue 1",
     "continent": "Europe",
     "country": "France",
     "population": 0,
@@ -481,7 +481,7 @@
   },
   {
     "name": "Nottingham Forest",
-    "league": "",
+    "league": "League Rejects",
     "continent": "Europe",
     "country": "England",
     "population": 0,
@@ -521,7 +521,7 @@
     },
     {
       "name": "Feyenoord",
-      "league": "",
+      "league": "Eredivisie",
       "continent": "Europe",
       "country": "Netherlands",
       "population": 0,
@@ -531,7 +531,7 @@
     },
     {
       "name": "Lens",
-      "league": "",
+      "league": "French Ligue 1",
       "continent": "Europe",
       "country": "France",
       "population": 0,
@@ -551,7 +551,7 @@
     },
     {
       "name": "Celta Vigo",
-      "league": "",
+      "league": "La Liga",
       "continent": "Europe",
       "country": "Spain",
       "population": 0,
@@ -561,7 +561,7 @@
     },
     {
       "name": "Lyon",
-      "league": "",
+      "league": "French Ligue 1",
       "continent": "Europe",
       "country": "France",
       "population": 0,
@@ -571,7 +571,7 @@
     },
     {
       "name": "FK Red Star Belgrade",
-      "league": "",
+      "league": "League Rejects",
       "continent": "Europe",
       "country": "Serbia",
       "population": 0,
@@ -601,7 +601,7 @@
     },
     {
       "name": "Freiburg",
-      "league": "",
+      "league": "German Bundesliga",
       "continent": "Europe",
       "country": "Germany",
       "population": 0,
@@ -611,7 +611,7 @@
     },
     {
       "name": "Zenit St. Petersburg",
-      "league": "",
+      "league": "League Rejects",
       "continent": "Europe",
       "country": "Russia",
       "population": 0,
@@ -651,7 +651,7 @@
     },
     {
       "name": "Fulham",
-      "league": "",
+      "league": "League Rejects",
       "continent": "Europe",
       "country": "England",
       "population": 0,
@@ -661,7 +661,7 @@
     },
     {
       "name": "The New Saints",
-      "league": "",
+      "league": "League Rejects",
       "continent": "Europe",
       "country": "Wales",
       "population": 0,
@@ -681,7 +681,7 @@
     },
     {
       "name": "Rayo Vallecano",
-      "league": "",
+      "league": "La Liga",
       "continent": "Europe",
       "country": "Spain",
       "population": 0,
@@ -691,7 +691,7 @@
     },
     {
       "name": "Hoffenheim",
-      "league": "",
+      "league": "German Bundesliga",
       "continent": "Europe",
       "country": "Germany",
       "population": 0,
@@ -701,7 +701,7 @@
     },
     {
       "name": "Flora Tallinn",
-      "league": "",
+      "league": "League Rejects",
       "continent": "Europe",
       "country": "Estonia",
       "population": 0,
@@ -711,7 +711,7 @@
     },
     {
       "name": "Athletic Bilbao",
-      "league": "",
+      "league": "La Liga",
       "continent": "Europe",
       "country": "Spain",
       "population": 0,
@@ -721,7 +721,7 @@
     },
     {
       "name": "RC Strasbourg",
-      "league": "",
+      "league": "French Ligue 1",
       "continent": "Europe",
       "country": "France",
       "population": 0,
@@ -741,7 +741,7 @@
     },
     {
       "name": "Braga",
-      "league": "",
+      "league": "League Rejects",
       "continent": "Europe",
       "country": "Portugal",
       "population": 0,
@@ -751,7 +751,7 @@
     },
     {
       "name": "Werder Bremen",
-      "league": "",
+      "league": "German Bundesliga",
       "continent": "Europe",
       "country": "Germany",
       "population": 0,
@@ -761,7 +761,7 @@
     },
     {
       "name": "Celtic",
-      "league": "",
+      "league": "League Rejects",
       "continent": "Europe",
       "country": "Scotland",
       "population": 0,
@@ -791,7 +791,7 @@
     },
     {
       "name": "FCI Levadia Tallinn",
-      "league": "",
+      "league": "League Rejects",
       "continent": "Europe",
       "country": "Estonia",
       "population": 0,
@@ -811,7 +811,7 @@
     },
     {
       "name": "Shakhtar Donetsk",
-      "league": "",
+      "league": "League Rejects",
       "continent": "Europe",
       "country": "Ukraine",
       "population": 0,
@@ -821,7 +821,7 @@
     },
     {
       "name": "PAOK FC",
-      "league": "",
+      "league": "Greek Super League",
       "continent": "Europe",
       "country": "Greece",
       "population": 0,
@@ -831,7 +831,7 @@
     },
     {
       "name": "AS Monaco",
-      "league": "",
+      "league": "French Ligue 1",
       "continent": "Europe",
       "country": "France",
       "population": 0,
@@ -871,7 +871,7 @@
     },
     {
       "name": "Dinamo Zagreb",
-      "league": "",
+      "league": "League Rejects",
       "continent": "Europe",
       "country": "Croatia",
       "population": 0,
@@ -881,7 +881,7 @@
     },
     {
       "name": "Real Sociedad",
-      "league": "",
+      "league": "La Liga",
       "continent": "Europe",
       "country": "Spain",
       "population": 0,
@@ -901,7 +901,7 @@
     },
     {
       "name": "Pafos FC",
-      "league": "",
+      "league": "League Rejects",
       "continent": "Europe",
       "country": "Cyprus",
       "population": 0,
@@ -911,7 +911,7 @@
     },
     {
       "name": "Viktoria Plzeň",
-      "league": "",
+      "league": "Czech First League",
       "continent": "Europe",
       "country": "Czech Republic",
       "population": 0,
@@ -921,7 +921,7 @@
     },
     {
       "name": "AZ Alkmaar",
-      "league": "",
+      "league": "Eredivisie",
       "continent": "Europe",
       "country": "Netherlands",
       "population": 0,
@@ -941,7 +941,7 @@
     },
     {
       "name": "Valencia",
-      "league": "",
+      "league": "La Liga",
       "continent": "Europe",
       "country": "Spain",
       "population": 0,
@@ -951,7 +951,7 @@
     },
     {
       "name": "Rennes",
-      "league": "",
+      "league": "French Ligue 1",
       "continent": "Europe",
       "country": "France",
       "population": 0,
@@ -961,7 +961,7 @@
     },
     {
       "name": "RCD Espanyol",
-      "league": "",
+      "league": "La Liga",
       "continent": "Europe",
       "country": "Spain",
       "population": 0,
@@ -991,7 +991,7 @@
     },
     {
       "name": "FC Midtjylland",
-      "league": "",
+      "league": "League Rejects",
       "continent": "Europe",
       "country": "Denmark",
       "population": 0,
@@ -2008,6 +2008,1036 @@
     "city": "Kortrijk",
     "kitColor": "#000000",
     "rankingPoints": 1317
+  },
+  {
+    "name": "Borussia Mönchengladbach",
+    "league": "German Bundesliga",
+    "continent": "Europe",
+    "country": "Germany",
+    "population": 0,
+    "city": "Mönchengladbach",
+    "kitColor": "#000000",
+    "rankingPoints": 1632
+  },
+  {
+    "name": "Mainz 05",
+    "league": "German Bundesliga",
+    "continent": "Europe",
+    "country": "Germany",
+    "population": 0,
+    "city": "Mainz",
+    "kitColor": "#000000",
+    "rankingPoints": 1587
+  },
+  {
+    "name": "Augsburg",
+    "league": "German Bundesliga",
+    "continent": "Europe",
+    "country": "Germany",
+    "population": 0,
+    "city": "Augsburg",
+    "kitColor": "#000000",
+    "rankingPoints": 1583
+  },
+  {
+    "name": "Wolfsburg",
+    "league": "German Bundesliga",
+    "continent": "Europe",
+    "country": "Germany",
+    "population": 0,
+    "city": "Wolfsburg",
+    "kitColor": "#000000",
+    "rankingPoints": 1580
+  },
+  {
+    "name": "FC Union Berlin",
+    "league": "German Bundesliga",
+    "continent": "Europe",
+    "country": "Germany",
+    "population": 0,
+    "city": "Berlin",
+    "kitColor": "#000000",
+    "rankingPoints": 1567
+  },
+  {
+    "name": "FC Köln",
+    "league": "German Bundesliga",
+    "continent": "Europe",
+    "country": "Germany",
+    "population": 0,
+    "city": "Cologne",
+    "kitColor": "#000000",
+    "rankingPoints": 1562
+  },
+  {
+    "name": "Hamburger SV",
+    "league": "German Bundesliga",
+    "continent": "Europe",
+    "country": "Germany",
+    "population": 0,
+    "city": "Hamburg",
+    "kitColor": "#000000",
+    "rankingPoints": 1558
+  },
+  {
+    "name": "Fortuna Düsseldorf",
+    "league": "German Bundesliga",
+    "continent": "Europe",
+    "country": "Germany",
+    "population": 0,
+    "city": "Düsseldorf",
+    "kitColor": "#000000",
+    "rankingPoints": 1541
+  },
+  {
+    "name": "Ingolstadt",
+    "league": "German Bundesliga",
+    "continent": "Europe",
+    "country": "Germany",
+    "population": 0,
+    "city": "Ingolstadt",
+    "kitColor": "#000000",
+    "rankingPoints": 1532
+  },
+  {
+    "name": "Schalke 04",
+    "league": "German Bundesliga",
+    "continent": "Europe",
+    "country": "Germany",
+    "population": 0,
+    "city": "Gelsenkirchen",
+    "kitColor": "#000000",
+    "rankingPoints": 1514
+  },
+  {
+    "name": "DSC Arminia Bielefeld",
+    "league": "German Bundesliga",
+    "continent": "Europe",
+    "country": "Germany",
+    "population": 0,
+    "city": "Bielefeld",
+    "kitColor": "#000000",
+    "rankingPoints": 1508
+  },
+  {
+    "name": "FC Heidenheim",
+    "league": "German Bundesliga",
+    "continent": "Europe",
+    "country": "Germany",
+    "population": 0,
+    "city": "Heidenheim",
+    "kitColor": "#000000",
+    "rankingPoints": 1500
+  },
+  {
+    "name": "Hertha BSC",
+    "league": "German Bundesliga",
+    "continent": "Europe",
+    "country": "Germany",
+    "population": 0,
+    "city": "Berlin",
+    "kitColor": "#000000",
+    "rankingPoints": 1491
+  },
+  {
+    "name": "Holstein Kiel",
+    "league": "German Bundesliga",
+    "continent": "Europe",
+    "country": "Germany",
+    "population": 0,
+    "city": "Kiel",
+    "kitColor": "#000000",
+    "rankingPoints": 1487
+  },
+  {
+    "name": "Trabzonspor",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Trabzon",
+    "kitColor": "#000000",
+    "rankingPoints": 1570
+  },
+  {
+    "name": "Beşiktaş",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Istanbul",
+    "kitColor": "#000000",
+    "rankingPoints": 1554
+  },
+  {
+    "name": "Samsunspor",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Samsun",
+    "kitColor": "#000000",
+    "rankingPoints": 1503
+  },
+  {
+    "name": "İstanbul Başakşehir",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Istanbul",
+    "kitColor": "#000000",
+    "rankingPoints": 1489
+  },
+  {
+    "name": "Göztepe AŞ",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Izmir",
+    "kitColor": "#000000",
+    "rankingPoints": 1448
+  },
+  {
+    "name": "Alanyaspor",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Alanya",
+    "kitColor": "#000000",
+    "rankingPoints": 1442
+  },
+  {
+    "name": "Gazişehir Gaziantep FK",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Gaziantep",
+    "kitColor": "#000000",
+    "rankingPoints": 1433
+  },
+  {
+    "name": "Kasımpaşa",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Istanbul",
+    "kitColor": "#000000",
+    "rankingPoints": 1419
+  },
+  {
+    "name": "Rizespor",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Rize",
+    "kitColor": "#000000",
+    "rankingPoints": 1400
+  },
+  {
+    "name": "Konyaspor",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Konya",
+    "kitColor": "#000000",
+    "rankingPoints": 1396
+  },
+  {
+    "name": "Sivasspor",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Sivas",
+    "kitColor": "#000000",
+    "rankingPoints": 1386
+  },
+  {
+    "name": "Kayserispor",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Kayseri",
+    "kitColor": "#000000",
+    "rankingPoints": 1377
+  },
+  {
+    "name": "Bursaspor",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Bursa",
+    "kitColor": "#000000",
+    "rankingPoints": 1376
+  },
+  {
+    "name": "Kocaelispor",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Izmit",
+    "kitColor": "#000000",
+    "rankingPoints": 1375
+  },
+  {
+    "name": "Osmanlıspor FK",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Ankara",
+    "kitColor": "#000000",
+    "rankingPoints": 1373
+  },
+  {
+    "name": "Eyüpspor",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Istanbul",
+    "kitColor": "#000000",
+    "rankingPoints": 1371
+  },
+  {
+    "name": "Ankaragücü",
+    "league": "Turkish Super League",
+    "continent": "Europe/Asia",
+    "country": "Turkey",
+    "population": 0,
+    "city": "Ankara",
+    "kitColor": "#000000",
+    "rankingPoints": 1370
+  },
+  {
+    "name": "AEK",
+    "league": "Greek Super League",
+    "continent": "Europe",
+    "country": "Greece",
+    "population": 0,
+    "city": "Athens",
+    "kitColor": "#000000",
+    "rankingPoints": 1620
+  },
+  {
+    "name": "Panathinaikos",
+    "league": "Greek Super League",
+    "continent": "Europe",
+    "country": "Greece",
+    "population": 0,
+    "city": "Athens",
+    "kitColor": "#000000",
+    "rankingPoints": 1602
+  },
+  {
+    "name": "Aris Thessaloniki FC",
+    "league": "Greek Super League",
+    "continent": "Europe",
+    "country": "Greece",
+    "population": 0,
+    "city": "Thessaloniki",
+    "kitColor": "#000000",
+    "rankingPoints": 1480
+  },
+  {
+    "name": "Olympiakos Volos",
+    "league": "Greek Super League",
+    "continent": "Europe",
+    "country": "Greece",
+    "population": 0,
+    "city": "Volos",
+    "kitColor": "#000000",
+    "rankingPoints": 1457
+  },
+  {
+    "name": "Levadiakos",
+    "league": "Greek Super League",
+    "continent": "Europe",
+    "country": "Greece",
+    "population": 0,
+    "city": "Livadeia",
+    "kitColor": "#000000",
+    "rankingPoints": 1409
+  },
+  {
+    "name": "Kavala",
+    "league": "Greek Super League",
+    "continent": "Europe",
+    "country": "Greece",
+    "population": 0,
+    "city": "Kavala",
+    "kitColor": "#000000",
+    "rankingPoints": 1384
+  },
+  {
+    "name": "Iraklis",
+    "league": "Greek Super League",
+    "continent": "Europe",
+    "country": "Greece",
+    "population": 0,
+    "city": "Thessaloniki",
+    "kitColor": "#000000",
+    "rankingPoints": 1367
+  },
+  {
+    "name": "Volos New Football Club",
+    "league": "Greek Super League",
+    "continent": "Europe",
+    "country": "Greece",
+    "population": 0,
+    "city": "Volos",
+    "kitColor": "#000000",
+    "rankingPoints": 1361
+  },
+  {
+    "name": "Xanthi FC",
+    "league": "Greek Super League",
+    "continent": "Europe",
+    "country": "Greece",
+    "population": 0,
+    "city": "Xanthi",
+    "kitColor": "#000000",
+    "rankingPoints": 1359
+  },
+  {
+    "name": "Atromitos",
+    "league": "Greek Super League",
+    "continent": "Europe",
+    "country": "Greece",
+    "population": 0,
+    "city": "Peristeri (Athens)",
+    "kitColor": "#000000",
+    "rankingPoints": 1358
+  },
+  {
+    "name": "Asteras Tripolis",
+    "league": "Greek Super League",
+    "continent": "Europe",
+    "country": "Greece",
+    "population": 0,
+    "city": "Tripoli",
+    "kitColor": "#000000",
+    "rankingPoints": 1358
+  },
+  {
+    "name": "Panetolikos",
+    "league": "Greek Super League",
+    "continent": "Europe",
+    "country": "Greece",
+    "population": 0,
+    "city": "Agrinio",
+    "kitColor": "#000000",
+    "rankingPoints": 1346
+  },
+  {
+    "name": "Panionios",
+    "league": "Greek Super League",
+    "continent": "Europe",
+    "country": "Greece",
+    "population": 0,
+    "city": "Nea Smyrni (Athens)",
+    "kitColor": "#000000",
+    "rankingPoints": 1326
+  },
+  {
+    "name": "Ionikos",
+    "league": "Greek Super League",
+    "continent": "Europe",
+    "country": "Greece",
+    "population": 0,
+    "city": "Nikaia (Athens)",
+    "kitColor": "#000000",
+    "rankingPoints": 1325
+  },
+  {
+    "name": "A.E. Kifisia F.C.",
+    "league": "Greek Super League",
+    "continent": "Europe",
+    "country": "Greece",
+    "population": 0,
+    "city": "Kifisia (Athens)",
+    "kitColor": "#000000",
+    "rankingPoints": 1319
+  },
+  {
+    "name": "Athens Kallithea F.C.",
+    "league": "Greek Super League",
+    "continent": "Europe",
+    "country": "Greece",
+    "population": 0,
+    "city": "Kallithea (Athens)",
+    "kitColor": "#000000",
+    "rankingPoints": 1314
+  },
+  {
+    "name": "Sparta Prague",
+    "league": "Czech First League",
+    "continent": "Europe",
+    "country": "Czech Republic",
+    "population": 0,
+    "city": "Prague",
+    "kitColor": "#000000",
+    "rankingPoints": 1614
+  },
+  {
+    "name": "Jablonec",
+    "league": "Czech First League",
+    "continent": "Europe",
+    "country": "Czech Republic",
+    "population": 0,
+    "city": "Jablonec nad Nisou",
+    "kitColor": "#000000",
+    "rankingPoints": 1534
+  },
+  {
+    "name": "Slovan Liberec",
+    "league": "Czech First League",
+    "continent": "Europe",
+    "country": "Czech Republic",
+    "population": 0,
+    "city": "Liberec",
+    "kitColor": "#000000",
+    "rankingPoints": 1492
+  },
+  {
+    "name": "Hradec Králové",
+    "league": "Czech First League",
+    "continent": "Europe",
+    "country": "Czech Republic",
+    "population": 0,
+    "city": "Hradec Králové",
+    "kitColor": "#000000",
+    "rankingPoints": 1463
+  },
+  {
+    "name": "Baník Ostrava",
+    "league": "Czech First League",
+    "continent": "Europe",
+    "country": "Czech Republic",
+    "population": 0,
+    "city": "Ostrava",
+    "kitColor": "#000000",
+    "rankingPoints": 1460
+  },
+  {
+    "name": "SK Sigma Olomouc",
+    "league": "Czech First League",
+    "continent": "Europe",
+    "country": "Czech Republic",
+    "population": 0,
+    "city": "Olomouc",
+    "kitColor": "#000000",
+    "rankingPoints": 1443
+  },
+  {
+    "name": "MFK Karviná",
+    "league": "Czech First League",
+    "continent": "Europe",
+    "country": "Czech Republic",
+    "population": 0,
+    "city": "Karviná",
+    "kitColor": "#000000",
+    "rankingPoints": 1397
+  },
+  {
+    "name": "Teplice",
+    "league": "Czech First League",
+    "continent": "Europe",
+    "country": "Czech Republic",
+    "population": 0,
+    "city": "Teplice",
+    "kitColor": "#000000",
+    "rankingPoints": 1385
+  },
+  {
+    "name": "Bohemians 1905",
+    "league": "Czech First League",
+    "continent": "Europe",
+    "country": "Czech Republic",
+    "population": 0,
+    "city": "Prague",
+    "kitColor": "#000000",
+    "rankingPoints": 1380
+  },
+  {
+    "name": "Mladá Boleslav",
+    "league": "Czech First League",
+    "continent": "Europe",
+    "country": "Czech Republic",
+    "population": 0,
+    "city": "Mladá Boleslav",
+    "kitColor": "#000000",
+    "rankingPoints": 1353
+  },
+  {
+    "name": "Slovácko",
+    "league": "Czech First League",
+    "continent": "Europe",
+    "country": "Czech Republic",
+    "population": 0,
+    "city": "Uherské Hradiště",
+    "kitColor": "#000000",
+    "rankingPoints": 1350
+  },
+  {
+    "name": "Vysočina Jihlava",
+    "league": "Czech First League",
+    "continent": "Europe",
+    "country": "Czech Republic",
+    "population": 0,
+    "city": "Jihlava",
+    "kitColor": "#000000",
+    "rankingPoints": 1341
+  },
+  {
+    "name": "Znojmo",
+    "league": "Czech First League",
+    "continent": "Europe",
+    "country": "Czech Republic",
+    "population": 0,
+    "city": "Znojmo",
+    "kitColor": "#000000",
+    "rankingPoints": 1331
+  },
+  {
+    "name": "FC Zlín",
+    "league": "Czech First League",
+    "continent": "Europe",
+    "country": "Czech Republic",
+    "population": 0,
+    "city": "Zlín",
+    "kitColor": "#000000",
+    "rankingPoints": 1323
+  },
+  {
+    "name": "FK Pardubice",
+    "league": "Czech First League",
+    "continent": "Europe",
+    "country": "Czech Republic",
+    "population": 0,
+    "city": "Pardubice",
+    "kitColor": "#000000",
+    "rankingPoints": 1315
+  },
+  {
+    "name": "FC Zbrojovka Brno",
+    "league": "Czech First League",
+    "continent": "Europe",
+    "country": "Czech Republic",
+    "population": 0,
+    "city": "Brno",
+    "kitColor": "#000000",
+    "rankingPoints": 1301
+  },
+  {
+    "name": "Brest",
+    "league": "French Ligue 1",
+    "continent": "Europe",
+    "country": "France",
+    "population": 0,
+    "city": "Brest",
+    "kitColor": "#000000",
+    "rankingPoints": 1615
+  },
+  {
+    "name": "Toulouse",
+    "league": "French Ligue 1",
+    "continent": "Europe",
+    "country": "France",
+    "population": 0,
+    "city": "Toulouse",
+    "kitColor": "#000000",
+    "rankingPoints": 1594
+  },
+  {
+    "name": "Nice",
+    "league": "French Ligue 1",
+    "continent": "Europe",
+    "country": "France",
+    "population": 0,
+    "city": "Nice",
+    "kitColor": "#000000",
+    "rankingPoints": 1567
+  },
+  {
+    "name": "Lorient",
+    "league": "French Ligue 1",
+    "continent": "Europe",
+    "country": "France",
+    "population": 0,
+    "city": "Lorient",
+    "kitColor": "#000000",
+    "rankingPoints": 1512
+  },
+  {
+    "name": "Auxerre",
+    "league": "French Ligue 1",
+    "continent": "Europe",
+    "country": "France",
+    "population": 0,
+    "city": "Auxerre",
+    "kitColor": "#000000",
+    "rankingPoints": 1502
+  },
+  {
+    "name": "Angers",
+    "league": "French Ligue 1",
+    "continent": "Europe",
+    "country": "France",
+    "population": 0,
+    "city": "Angers",
+    "kitColor": "#000000",
+    "rankingPoints": 1496
+  },
+  {
+    "name": "Sochaux",
+    "league": "French Ligue 1",
+    "continent": "Europe",
+    "country": "France",
+    "population": 0,
+    "city": "Montbéliard",
+    "kitColor": "#000000",
+    "rankingPoints": 1490
+  },
+  {
+    "name": "Reims",
+    "league": "French Ligue 1",
+    "continent": "Europe",
+    "country": "France",
+    "population": 0,
+    "city": "Reims",
+    "kitColor": "#000000",
+    "rankingPoints": 1486
+  },
+  {
+    "name": "Le Havre AC",
+    "league": "French Ligue 1",
+    "continent": "Europe",
+    "country": "France",
+    "population": 0,
+    "city": "Le Havre",
+    "kitColor": "#000000",
+    "rankingPoints": 1484
+  },
+  {
+    "name": "Paris FC",
+    "league": "French Ligue 1",
+    "continent": "Europe",
+    "country": "France",
+    "population": 0,
+    "city": "Paris",
+    "kitColor": "#000000",
+    "rankingPoints": 1472
+  },
+  {
+    "name": "SC Bastia",
+    "league": "French Ligue 1",
+    "continent": "Europe",
+    "country": "France",
+    "population": 0,
+    "city": "Bastia",
+    "kitColor": "#000000",
+    "rankingPoints": 1464
+  },
+  {
+    "name": "Nantes",
+    "league": "French Ligue 1",
+    "continent": "Europe",
+    "country": "France",
+    "population": 0,
+    "city": "Nantes",
+    "kitColor": "#000000",
+    "rankingPoints": 1461
+  },
+  {
+    "name": "Ajax Amsterdam",
+    "league": "Eredivisie",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "population": 0,
+    "city": "Amsterdam",
+    "kitColor": "#000000",
+    "rankingPoints": 1588
+  },
+  {
+    "name": "FC Twente",
+    "league": "Eredivisie",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "population": 0,
+    "city": "Enschede",
+    "kitColor": "#000000",
+    "rankingPoints": 1579
+  },
+  {
+    "name": "FC Utrecht",
+    "league": "Eredivisie",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "population": 0,
+    "city": "Utrecht",
+    "kitColor": "#000000",
+    "rankingPoints": 1566
+  },
+  {
+    "name": "NEC Nijmegen",
+    "league": "Eredivisie",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "population": 0,
+    "city": "Nijmegen",
+    "kitColor": "#000000",
+    "rankingPoints": 1565
+  },
+  {
+    "name": "Go Ahead Eagles",
+    "league": "Eredivisie",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "population": 0,
+    "city": "Deventer",
+    "kitColor": "#000000",
+    "rankingPoints": 1476
+  },
+  {
+    "name": "Sparta Rotterdam",
+    "league": "Eredivisie",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "population": 0,
+    "city": "Rotterdam",
+    "kitColor": "#000000",
+    "rankingPoints": 1473
+  },
+  {
+    "name": "SC Heerenveen",
+    "league": "Eredivisie",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "population": 0,
+    "city": "Heerenveen",
+    "kitColor": "#000000",
+    "rankingPoints": 1446
+  },
+  {
+    "name": "FC Groningen",
+    "league": "Eredivisie",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "population": 0,
+    "city": "Groningen",
+    "kitColor": "#000000",
+    "rankingPoints": 1431
+  },
+  {
+    "name": "PEC Zwolle",
+    "league": "Eredivisie",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "population": 0,
+    "city": "Zwolle",
+    "kitColor": "#000000",
+    "rankingPoints": 1429
+  },
+  {
+    "name": "Fortuna Sittard",
+    "league": "Eredivisie",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "population": 0,
+    "city": "Sittard",
+    "kitColor": "#000000",
+    "rankingPoints": 1407
+  },
+  {
+    "name": "Heracles",
+    "league": "Eredivisie",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "population": 0,
+    "city": "Almelo",
+    "kitColor": "#000000",
+    "rankingPoints": 1390
+  },
+  {
+    "name": "SC Telstar",
+    "league": "Eredivisie",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "population": 0,
+    "city": "Velsen",
+    "kitColor": "#000000",
+    "rankingPoints": 1378
+  },
+  {
+    "name": "RKC Waalwijk",
+    "league": "Eredivisie",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "population": 0,
+    "city": "Waalwijk",
+    "kitColor": "#000000",
+    "rankingPoints": 1356
+  },
+  {
+    "name": "Vitesse",
+    "league": "Eredivisie",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "population": 0,
+    "city": "Arnhem",
+    "kitColor": "#000000",
+    "rankingPoints": 1351
+  },
+  {
+    "name": "Roda JC Kerkrade",
+    "league": "Eredivisie",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "population": 0,
+    "city": "Kerkrade",
+    "kitColor": "#000000",
+    "rankingPoints": 1348
+  },
+  {
+    "name": "FC Emmen",
+    "league": "Eredivisie",
+    "continent": "Europe",
+    "country": "Netherlands",
+    "population": 0,
+    "city": "Emmen",
+    "kitColor": "#000000",
+    "rankingPoints": 1342
+  },
+  {
+    "name": "Osasuna",
+    "league": "La Liga",
+    "continent": "Europe",
+    "country": "Spain",
+    "population": 28,
+    "city": "Pamplona",
+    "kitColor": "#000000",
+    "rankingPoints": 1618
+  },
+  {
+    "name": "Deportivo Alaves",
+    "league": "La Liga",
+    "continent": "Europe",
+    "country": "Spain",
+    "population": 63,
+    "city": "Vitoria-Gasteiz",
+    "kitColor": "#000000",
+    "rankingPoints": 1612
+  },
+  {
+    "name": "Getafe",
+    "league": "La Liga",
+    "continent": "Europe",
+    "country": "Spain",
+    "population": 51,
+    "city": "Getafe",
+    "kitColor": "#000000",
+    "rankingPoints": 1611
+  },
+  {
+    "name": "Mallorca",
+    "league": "La Liga",
+    "continent": "Europe",
+    "country": "Spain",
+    "population": 40,
+    "city": "Palma",
+    "kitColor": "#000000",
+    "rankingPoints": 1604
+  },
+  {
+    "name": "Sevilla",
+    "league": "La Liga",
+    "continent": "Europe",
+    "country": "Spain",
+    "population": 41,
+    "city": "Seville",
+    "kitColor": "#000000",
+    "rankingPoints": 1598
+  },
+  {
+    "name": "Leganés",
+    "league": "La Liga",
+    "continent": "Europe",
+    "country": "Spain",
+    "population": 7,
+    "city": "Leganés",
+    "kitColor": "#000000",
+    "rankingPoints": 1590
+  },
+  {
+    "name": "Elche",
+    "league": "La Liga",
+    "continent": "Europe",
+    "country": "Spain",
+    "population": 119,
+    "city": "Elche",
+    "kitColor": "#000000",
+    "rankingPoints": 1586
+  },
+  {
+    "name": "SD Huesca",
+    "league": "La Liga",
+    "continent": "Europe",
+    "country": "Spain",
+    "population": 0,
+    "city": "Huesca",
+    "kitColor": "#000000",
+    "rankingPoints": 1553
+  },
+  {
+    "name": "Levante",
+    "league": "La Liga",
+    "continent": "Europe",
+    "country": "Spain",
+    "population": 92,
+    "city": "Valencia",
+    "kitColor": "#000000",
+    "rankingPoints": 1549
+  },
+  {
+    "name": "Cádiz CF",
+    "league": "La Liga",
+    "continent": "Europe",
+    "country": "Spain",
+    "population": 11,
+    "city": "Cádiz",
+    "kitColor": "#000000",
+    "rankingPoints": 1527
+  },
+  {
+    "name": "Girona",
+    "league": "La Liga",
+    "continent": "Europe",
+    "country": "Spain",
+    "population": 221,
+    "city": "Girona",
+    "kitColor": "#000000",
+    "rankingPoints": 1524
+  },
+  {
+    "name": "Eibar",
+    "league": "La Liga",
+    "continent": "Europe",
+    "country": "Spain",
+    "population": 6,
+    "city": "Eibar",
+    "kitColor": "#000000",
+    "rankingPoints": 1517
   }
-  ]
+]
 
